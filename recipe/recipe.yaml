@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "0.2.10"
+  version: "0.2.11"
 
 package:
   name: fastaudit
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/f/fastaudit/fastaudit-${{ version }}.tar.gz
-  sha256: 01e811073910fc66462d5ea835bdb27f66efaaf65646c9f7ea9a876de513b42a
+  sha256: 7c789d4c8cdf1b68c734fd3860dc6f14a5f415342293575cf11f172e3730401b
 
 build:
   number: 0
@@ -33,7 +33,7 @@ tests:
       python_version:
         - ${{ python_min }}.*
         - "*"
-      
+
 
 about:
   summary: A lightweight execution guard for running LLM-generated Python in a normal Python process.

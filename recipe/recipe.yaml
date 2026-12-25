@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "0.2.12"
+  version: "0.2.13"
   python_min: "3.12"
 
 package:
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/f/fastaudit/fastaudit-${{ version }}.tar.gz
-  sha256: 91fc8c561d7c17333f00ff48a2e8c381af67c09fe8a1a98764582a8b128799b2
+  sha256: b6c42267e21c043d6c778486266cd6ae3e1f2b8882f5d76474e18e2cdad1bc64
 
 build:
   number: 0
